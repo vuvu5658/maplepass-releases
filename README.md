@@ -12,14 +12,14 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/home-idle.png" alt="홈 화면 (연결 전)" width="300" />
+      <img src="docs/screenshots/home-idle.png" alt="홈 화면 (출발 전 · 여권 표지)" width="300" />
       <br />
-      <sub>홈 · 연결 전</sub>
+      <sub>홈 · 출발 전 (여권 표지)</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshots/home-connected.png" alt="홈 화면 (연결됨)" width="300" />
+      <img src="docs/screenshots/home-connected.png" alt="홈 화면 (모험 중 · 여권 내지)" width="300" />
       <br />
-      <sub>홈 · 연결됨 (핑 · 국가 · 게임 적용 표시)</sub>
+      <sub>홈 · 모험 중 (여권 내지 · 핑/국가/게임 적용)</sub>
     </td>
   </tr>
 </table>
@@ -39,7 +39,7 @@
     <td align="center" width="33%">
       <img src="docs/screenshots/settings.png" alt="앱 설정" width="240" />
       <br />
-      <sub>앱 설정 · 자동 연결 및 트레이</sub>
+      <sub>앱 설정 · 자동 실행/연결 및 트레이</sub>
     </td>
   </tr>
 </table>
@@ -50,18 +50,18 @@
 
 - **게임 프로세스 전용 분할 터널링** — `MapleStory.exe`와 넥슨 런처 트래픽만 WireGuard 터널로 라우팅하며, 나머지 앱은 로컬 회선으로 유지합니다.
 - **간편한 WireGuard 프로필 관리** — `.conf` 파일 드래그 앤 드롭, 파일 불러오기, 클립보드 붙여넣기, 다중 프로필 전환과 이름 변경을 지원합니다.
-- **실시간 연결 검증 및 게임 감지** — 연결 직후 출구 국가·IP와 TCP/UDP 핑을 확인하고, 실행 중인 게임/런처의 적용 여부 및 재실행 필요 상태를 표시합니다.
+- **실시간 게임 감지 & 하이브리드 게임 서버 핑** — 연결 직후 출구 국가·IP와 핑을 검증하고, `MapleStory.exe` 접속이 감지되면 실제 게임 서버 TCP RTT 기반 핑으로 자동 전환하며 게임/런처 적용 여부 및 재실행 필요 상태를 표시합니다.
 - **자동 복구 및 프로필 전환** — 터널이 끊어지면 자동으로 재연결을 시도하며, 필요 시 예비 프로필로 전환합니다.
-- **시스템 트레이 및 자동 시작 옵션** — 실행 시 자동 연결, 트레이로 시작, 패치 다운로드 해외 연결 여부를 전용 설정 화면에서 제어합니다.
-- **앱 내 자동 업데이트** — 새 릴리스가 공개되면 SHA-256 무결성 검증 후 원클릭으로 업데이트합니다.
+- **전용 앱 설정 & 시스템 트레이** — Windows 시작 시 자동 실행(작업 스케줄러 기반 · 로그인 시 UAC 없이 실행), 실행 시 자동 연결, 트레이로 시작, 패치 다운로드 해외 연결 여부를 전용 설정(`•••`) 화면에서 제어합니다.
+- **전용 인앱 자동 업데이트** — 새 릴리스가 공개되면 앱 내 전용 업데이트 화면에서 변경 사항을 확인하고, SHA-256 무결성 검증 후 원클릭으로 업데이트·자동 재실행합니다.
 
 ---
 
 ## 빠른 시작
 
-1. [Releases](https://github.com/vuvu5658/maplepass-releases/releases/latest)에서 최신 `MaplePass.exe`를 내려받아 압축을 푼 뒤 실행합니다.
+1. [Releases](https://github.com/vuvu5658/maplepass-releases/releases/latest)에서 최신 `MaplePass.exe`를 내려받아 실행합니다.
 2. 개인 WireGuard `.conf` 파일을 창으로 드래그 앤 드롭하거나 **파일 불러오기 / 설정 붙여넣기**로 등록합니다.
-3. 중앙 단풍잎 버튼을 눌러 연결한 뒤 글로벌 클래식 메이플스토리를 실행합니다.
+3. 여권 표지의 **「여권 열고 출발하기」** 버튼을 눌러 연결한 뒤 글로벌 클래식 메이플스토리를 실행합니다.
 
 ---
 
